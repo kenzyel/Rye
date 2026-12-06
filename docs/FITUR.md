@@ -1,4 +1,4 @@
-# Daftar fitur xorizn-bot
+
 
 Dibuat otomatis dari plugin yang termuat. Menu bot: `.menu`, `.menu <kategori>`, `.menu all`.
 
