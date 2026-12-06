@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Database & Local Storage
+database/*.sqlite
+database/*.sqlite-wal
+database/*.sqlite-shm
+database/*.db
+database/backups/
+storage/images/*
+storage/videos/*
+storage/audio/*
+storage/stickers/*
+storage/temp/*
+!storage/**/.gitkeep
+
+# WhatsApp Session & Auth
+sessions/
+auth_info*/
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Logs
+logs/*.log
+logs/*.txt
+logs/*.pid
+logs/*.json
+!logs/.gitkeep
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
